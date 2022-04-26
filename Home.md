@@ -1,1 +1,1 @@
-https://pxkh.guahao.gov.cn/yz/training-index-admin/user
+https://pxkh.guahao.gov.cn
